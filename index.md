@@ -1,8 +1,8 @@
 ---
 layout: page
-title: 概要
+title: Software Library Documentation
 ---
 
 # Java Library API
 
- - [0.8.7/api](doc/java/8/lib/0.8.7/api/index.html)
+ - [0.8.7](doc/java/8/lib/0.8.7/api/index.html)
