@@ -1,4 +1,5 @@
-title: Extreme Library Document
-description: Extreme Co.,Ltd.
+title: Extreme Software Library Documentation
+description: This documentation covers the APIs and other details for the Java library we provide.
+theme: jekyll-theme-slate
 #theme: jekyll-theme-cayman
-theme: jekyll-theme-hacker
+#theme: jekyll-theme-hacker
